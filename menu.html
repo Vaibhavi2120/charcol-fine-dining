@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu - The Taste Factory</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">The Taste Factory</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="index.html#gallery">Gallery</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="menu" class="menu menu-page">
+    <h2>Our Menu</h2>
+    <p class="menu-note">Choose a category to view the menu.</p>
+
+    <div class="menu-tabs">
+      <button onclick="showMenu('starters', this)" class="tab-btn">Starters</button>
+      <button onclick="showMenu('dimsums', this)" class="tab-btn">Dimsums</button>
+      <button onclick="showMenu('maincourse', this)" class="tab-btn">Main Course</button>
+      <button onclick="showMenu('biryani', this)" class="tab-btn">Rice & Biryani</button>
+      <button onclick="showMenu('ricenoodles', this)" class="tab-btn">Rice & Noodles</button>
+      <button onclick="showMenu('breads', this)" class="tab-btn">Indian Breads</button>
+      <button onclick="showMenu('salad', this)" class="tab-btn">Salad & Raita</button>
+      <button onclick="showMenu('pizza', this)" class="tab-btn">Pizza</button>
+      <button onclick="showMenu('pasta', this)" class="tab-btn">Pasta</button>
+      <button onclick="showMenu('desserts', this)" class="tab-btn">Desserts</button>
+      <button onclick="showMenu('mocktails', this)" class="tab-btn">Mocktails</button>
+    </div>
+
+    <div id="menu-placeholder" class="menu-placeholder">
+      <h3>Select any menu category above</h3>
+      <p>Click on Starters, Dimsums, Main Course, Pizza, Pasta or any category to view items.</p>
+    </div>
+
+    <!-- Starters -->
+    <div id="starters" class="menu-list">
+
+      <div class="menu-category">
+        <h2>Pan Asian - Starters Vegetarian</h2>
+      </div>
+
+      <div class="menu-item">
+        <h3>Chilli Paneer</h3>
+        <span>₹380</span>
+        <p>Deep fried cottage cheese, bell pepper and onion tossed with chilli garlic sauce.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Mushroom Duplex</h3>
+        <span>₹380</span>
+        <p>Button mushroom stuffed with spinach and cheese, served with thousand island sauce.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Veg Manchurian Dry</h3>
+        <span>₹355</span>
+        <p>Exotic mix vegetable balls tossed with garlic, shallot, green chilli and coriander.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Corn Salt-n-Pepper</h3>
+        <span>₹365</span>
+        <p>Deep fried American crispy corn tossed with salt and pepper.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Honey Chilli Potato</h3>
+        <span>₹355</span>
+        <p>Crispy fried potato tossed with garlic, honey, lotus stem and chilli.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Veg Spring Roll</h3>
+        <span>₹355</span>
+        <p>Mixed vegetable wrapped in flour skin and golden fried, served with various types of sauces.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Cigar Roll</h3>
+        <span>₹385</span>
+        <p>Cheese and American corn roll in pancake, fried with panko crumb and served with various types of sauces.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Crispy Chilli Baby Corn</h3>
+        <span>₹380</span>
+      </div>
+
+      <div class="menu-item">
+        <h3>French Fries</h3>
+        <span>₹250</span>
+      </div>
+
+      <div class="menu-item">
+        <h3>Garlic Bread</h3>
+        <span>₹210</span>
+      </div>
+
+      <div class="menu-item">
+        <h3>Cheese Garlic Bread</h3>
+        <span>₹355</span>
+      </div>
+
+      <div class="menu-category">
+        <h2>Pan Asian - Starters Non Vegetarian</h2>
+      </div>
+
+      <div class="menu-item">
+        <h3>Chicken Drumstick</h3>
+        <span>₹465</span>
+        <p>Juicy chicken in sweet & spicy sauce with bell peppers.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Chingchang Chicken Beijing Style</h3>
+        <span>₹465</span>
+        <p>Crispy fried diced chicken tossed with black bean & cashew with burnt chilli.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Chicken Dry Red Chilli Sake Wine</h3>
+        <span>₹465</span>
+        <p>Crispy deep fried chicken, sake wine flavour with smoked burnt chilli.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Korean Fried Chicken Gochujang</h3>
+        <span>₹465</span>
+        <p>Crispy fried chicken tossed with Korean gochujang garnished with sesame seed & cashew.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Chilli Chicken</h3>
+        <span>₹465</span>
+        <p>Old favourite hot & spicy chicken with bell pepper and onion.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Tai Chi Chicken</h3>
+        <span>₹465</span>
+        <p>Whole Thai chicken marinated with ginger, garlic, celery, tossed with onion and bell pepper flavoured with five spice.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Mangolian Chicken</h3>
+        <span>₹465</span>
+        <p>Diced chicken, fresh beans and bell pepper tossed with ginger and dried red chilli.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Fish Finger</h3>
+        <span>₹495</span>
+        <p>Sole fish marinated with mustard, salt and pepper, deep fried and served with tartar sauce.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Fish Orly</h3>
+        <span>₹495</span>
+        <p>Crispy deep fried sole fish served with tartar sauce.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Butter Garlic Prawns</h3>
+        <span>₹625</span>
+        <p>Grilled prawns served with butter garlic sauce and house salad.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Golden Fried Prawns</h3>
+        <span>₹625</span>
+        <p>Tempura fried crispy prawns served with hot garlic sauce.</p>
+      </div>
+    </div>
+
+    <!-- Dimsums -->
+    <div id="dimsums" class="menu-list">
+      <div class="menu-category">
+        <h2>Dimsums</h2>
+      </div>
+
+      <div class="menu-item">
+        <h3>Veg Dimsum</h3>
+        <span>₹365</span>
+        <p>Exotic seasonal vegetables with transparent dough.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Spicy Chicken Dimsum</h3>
+        <span>₹385</span>
+        <p>Imported dough with spicy chicken filling, served with three types of Asian sauce.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Veg Momos</h3>
+        <span>₹355</span>
+        <p>Available steamed or fried.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Chicken Momos</h3>
+        <span>₹375</span>
+        <p>Available steamed or fried.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Tandoori Momos</h3>
+        <span>Veg ₹355 / Chicken ₹375</span>
+      </div>
+    </div>
+
+    <!-- Main Course -->
+    <div id="maincourse" class="menu-list">
+
+      <div class="menu-category">
+        <h2>Indian Main Course - Non Vegetarian</h2>
+      </div>
+
+      <div class="menu-item">
+        <h3>Butter Chicken</h3>
+        <span>₹490</span>
+        <p>Roasted chicken simmered in rich tomato gravy.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Kadhai Murg</h3>
+        <span>₹490</span>
+        <p>Chicken cooked in traditional way, finished in home made masala.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Murg Dhaba Curry</h3>
+        <span>₹490</span>
+        <p>Chicken cooked in mouth-watering gravy.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Murg Lababdar</h3>
+        <span>₹490</span>
+        <p>Tender pieces of chicken tikka cooked in thick onion and tomato gravy.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Murg Boti Masala</h3>
+        <span>₹490</span>
+        <p>Tender pieces of chicken tikka simmered in onion and tomato gravy with capsicum and homemade Indian spice.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Adaraki Dhaniya Murg</h3>
+        <span>₹490</span>
+        <p>Chicken cooked with tomato, onion and cashew gravy with fresh coriander leaves and ginger flakes.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Mutton Rogan Josh</h3>
+        <span>₹510</span>
+        <p>Moderately spiced lamb curry flavoured with oil from the bark of the tree in Kashmiri ratanjot.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Mutton Rara</h3>
+        <span>₹510</span>
+        <p>A combination of minced mutton and mutton pieces cooked with traditional spices.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Khade Masale Ka Bhuna Gosht</h3>
+        <span>₹510</span>
+        <p>Mutton cooked in spicy onion and tomato chopped gravy flavoured with Indian whole spices.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Punjabi Gosht</h3>
+        <span>₹510</span>
+        <p>A traditional Punjabi delicacy meat.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Fish Tikka Masala</h3>
+        <span>₹510</span>
+        <p>Tandoori roasted fish tikka cooked with mouth-watering masala gravy.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Egg Curry</h3>
+        <span>₹375</span>
+        <p>Boiled egg delicately cooked with onion and tomato gravy.</p>
+      </div>
+
+      <div class="menu-category">
+        <h2>Indian Main Course - Vegetarian</h2>
+      </div>
+
+      <div class="menu-item">
+        <h3>Mix Veg</h3>
+        <span>₹410</span>
+        <p>Assorted fresh vegetables and cottage cheese cooked with home made style.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Hing Jeera Aloo</h3>
+        <span>₹360</span>
+        <p>Home made traditional style.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Palak Corn</h3>
+        <span>₹380</span>
+        <p>American corn cooked with spinach and in house special Indian spices.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Aloo Gobhi</h3>
+        <span>₹380</span>
+        <p>Fresh cauliflower and potato cooked in a flavourful blend of traditional spices.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Kashmiri Dum Aloo</h3>
+        <span>₹425</span>
+        <p>Delicately cooked in rich and aromatic gravy with a hint of cardamom.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Corn Capsicum Lababdar</h3>
+        <span>₹425</span>
+        <p>A combination of American corn and tri colour bell peppers prepared in onion and tomato gravy.</p>
+      </div>
+
+      <div class="menu-category">
+        <h2>Pan Asian - Main Course</h2>
+      </div>
+
+      <div class="menu-item">
+        <h3>Kung Pao Paneer Gravy</h3>
+        <span>₹415</span>
+        <p>Crispy fried diced cottage cheese, smoked chilli and peanut, flavoured with Chinese black vinegar.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Chilli Paneer Gravy</h3>
+        <span>₹415</span>
+        <p>Deep fried cottage cheese tossed with bell peppers and onion with chilli garlic gravy.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Veg Manchurian Gravy</h3>
+        <span>₹385</span>
+        <p>Exotic mix vegetable balls tossed with garlic, shallot, green chilli and coriander.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Chicken Schezwan Sauce Gravy</h3>
+        <span>₹490</span>
+        <p>Diced chicken and bell pepper flavoured with coriander and Schezwan pepper.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Chilli Chicken Gravy</h3>
+        <span>₹490</span>
+        <p>Deep fried chicken and bell pepper, onion with chilli garlic gravy.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Kung Pao Chicken Gravy</h3>
+        <span>₹490</span>
+        <p>Crispy fried diced chicken, smoked chilli and peanut flavoured with Chinese black vinegar.</p>
+      </div>
+    </div>
+
+    <!-- Rice & Biryani -->
+    <div id="biryani" class="menu-list">
+      <div class="menu-category">
+        <h2>Rice & Biryani</h2>
+      </div>
+
+      <div class="menu-item">
+        <h3>Murgh Handi Biryani</h3>
+        <span>₹515</span>
+        <p>Murgh dum biryani served with burani raita.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Mutton Handi Biryani</h3>
+        <span>₹525</span>
+        <p>Mutton dum biryani served in handi with burani raita.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Vegetable Handi Biryani</h3>
+        <span>₹430</span>
+        <p>Veg dum biryani served in handi with burani raita.</p>
+      </div>
+
+      <div class="menu-item"><h3>Veg Pulao</h3><span>₹295</span></div>
+      <div class="menu-item"><h3>Jeera Rice</h3><span>₹290</span></div>
+      <div class="menu-item"><h3>Peas Pulao</h3><span>₹295</span></div>
+      <div class="menu-item"><h3>Steamed Rice</h3><span>₹250</span></div>
+    </div>
+
+    <!-- Rice & Noodles -->
+    <div id="ricenoodles" class="menu-list">
+      <div class="menu-category">
+        <h2>Rice & Noodles</h2>
+      </div>
+
+      <div class="menu-item"><h3>Fried Rice</h3><span>Veg ₹305 / Chicken ₹325</span></div>
+      <div class="menu-item"><h3>Singapore Fried Rice</h3><span>Veg ₹305 / Chicken ₹325</span></div>
+      <div class="menu-item"><h3>Hakka Noodles</h3><span>Veg ₹305 / Chicken ₹325</span></div>
+      <div class="menu-item"><h3>Chilli Garlic Noodles</h3><span>Veg ₹305 / Chicken ₹325</span></div>
+    </div>
+
+    <!-- Indian Breads -->
+    <div id="breads" class="menu-list">
+      <div class="menu-category">
+        <h2>Indian Breads</h2>
+      </div>
+
+      <div class="menu-item"><h3>Tandoori Roti</h3><span>₹45</span></div>
+      <div class="menu-item"><h3>Butter Roti</h3><span>₹55</span></div>
+      <div class="menu-item"><h3>Roomali Roti</h3><span>₹55</span></div>
+      <div class="menu-item"><h3>Garlic Roti</h3><span>₹60</span></div>
+      <div class="menu-item"><h3>Missi Roti</h3><span>₹65</span></div>
+      <div class="menu-item"><h3>Plain Naan</h3><span>₹80</span></div>
+      <div class="menu-item"><h3>Butter Naan</h3><span>₹90</span></div>
+      <div class="menu-item"><h3>Lachedar Paratha</h3><span>₹85</span></div>
+      <div class="menu-item"><h3>Pudina Paratha</h3><span>₹90</span></div>
+      <div class="menu-item"><h3>Red Chilly Paratha</h3><span>₹90</span></div>
+      <div class="menu-item"><h3>Green Chilly Paratha</h3><span>₹90</span></div>
+      <div class="menu-item"><h3>Garlic Naan</h3><span>₹90</span></div>
+      <div class="menu-item"><h3>Stuffed Paratha</h3><span>₹95</span></div>
+      <div class="menu-item"><h3>Paneer Kulcha</h3><span>₹110</span></div>
+      <div class="menu-item"><h3>Mutton Keema Kulcha</h3><span>₹140</span></div>
+    </div>
+
+    <!-- Salad & Raita -->
+    <div id="salad" class="menu-list">
+      <div class="menu-category">
+        <h2>Salad & Raita</h2>
+      </div>
+
+      <div class="menu-item"><h3>Masala Papad</h3><span>₹190</span></div>
+      <div class="menu-item"><h3>Roasted Papad</h3><span>₹95</span><p>2 pieces.</p></div>
+      <div class="menu-item"><h3>Green Salad</h3><span>₹150</span></div>
+      <div class="menu-item"><h3>Mix Veg Raita</h3><span>₹180</span></div>
+      <div class="menu-item"><h3>Pineapple Raita</h3><span>₹190</span></div>
+      <div class="menu-item"><h3>Boondi Raita</h3><span>₹190</span></div>
+    </div>
+
+    <!-- Pizza -->
+    <div id="pizza" class="menu-list">
+      <div class="menu-category">
+        <h2>Pizza</h2>
+      </div>
+
+      <div class="menu-item">
+        <h3>Classic Margarita</h3>
+        <span>₹405</span>
+        <p>Classic margarita mozzarella, cheese and basil.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Veg Farmer</h3>
+        <span>₹435</span>
+        <p>Onion, tomato, bell pepper, corn, mushroom, cherry tomato, black olive, basil and mozzarella cheeses.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Paneer Tikka Pizza</h3>
+        <span>₹445</span>
+        <p>Roasted paneer tikka, onion, capsicum and mozzarella cheese.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Barbeque Chicken Pizza</h3>
+        <span>₹465</span>
+        <p>BBQ marinated chicken pizza with olive and mozzarella cheese.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Chicken Tikka Pizza</h3>
+        <span>₹465</span>
+        <p>Roasted chicken tikka, onion, capsicum and mozzarella cheese.</p>
+      </div>
+    </div>
+
+    <!-- Pasta -->
+    <div id="pasta" class="menu-list">
+      <div class="menu-category">
+        <h2>Pasta</h2>
+        <p>Choice of Pasta: Penne / Spaghetti</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Penne Arabiata</h3>
+        <span>Veg ₹385 / Chicken ₹405</span>
+        <p>Pasta cooked in spicy tomato sauce garnished with parmesan cheese and basil leaves, served with garlic bread.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Penne Peri Peri</h3>
+        <span>Veg ₹385 / Chicken ₹405</span>
+        <p>Peri peri hot and spicy sauce served with garlic bread.</p>
+      </div>
+
+      <div class="menu-item"><h3>Penne Alfredo</h3><span>Veg ₹385 / Chicken ₹405</span></div>
+      <div class="menu-item"><h3>Penne Mix Sauce</h3><span>Veg ₹385 / Chicken ₹405</span></div>
+    </div>
+
+    <!-- Desserts -->
+    <div id="desserts" class="menu-list">
+      <div class="menu-category">
+        <h2>Dessert</h2>
+      </div>
+
+      <div class="menu-item">
+        <h3>Chocolate Fudge Cake</h3>
+        <span>₹250</span>
+        <p>Hot brownie served with vanilla ice cream and chocolate sauce.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Sizzling Brownie</h3>
+        <span>₹265</span>
+        <p>Hot brownie served with vanilla ice cream and chocolate sauce, served on sizzling platter.</p>
+      </div>
+
+      <div class="menu-item"><h3>Choice of Ice Creams</h3><span>₹135</span></div>
+      <div class="menu-item"><h3>Gulab Jamun</h3><span>₹135</span><p>2 pieces.</p></div>
+    </div>
+
+    <!-- Mocktails -->
+    <div id="mocktails" class="menu-list">
+      <div class="menu-category">
+        <h2>Mocktails & Beverages</h2>
+      </div>
+
+      <div class="menu-item">
+        <h3>Mineral Water</h3>
+        <span>₹60</span>
+        <p>1 litre bottle.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Mocktails</h3>
+        <span>Price on request</span>
+        <p>Add exact mocktail names after getting the beverage menu.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
